@@ -3,6 +3,10 @@
 
 Le versioni con protocollo diverso non si collegano tra loro: aggiorna tutti i dispositivi alla stessa versione principale (la 0.4.1 si collega con la 0.4.0; la 0.5 si collega con la 0.4).
 
+## 0.5.40 — 28 novembre 2026
+- **Meno lavoro per processore e memoria, stessa qualità**: il visore in modo video usa sempre lo stesso spazio per ogni fotogramma decodificato (prima ne creava uno nuovo da 8 MB a fotogramma Full HD, circa 200 MB al secondo da far ripulire); in modo riquadri i blocchi temporanei vengono presi in prestito e restituiti; a schermo fermo il PC comandato non copia più l'immagine di riferimento e non la rimpicciolisce di nuovo.
+- **Processore e memoria nel registro**: ogni minuto la riga «SCHERMO ultimo minuto» riporta anche il processore usato dal programma (in % del PC), la memoria occupata e quella di ffmpeg.
+
 ## 0.5.39 — 27 novembre 2026
 - **Slovacco**: l'interfaccia passa da 36 a 37 lingue, le stesse degli altri programmi IC8TEM (YA-NEC, YA-MS, YAEC, E-LAYER ANALYZER, LIVETROPOVHF, YA-GT). Nessun cambiamento nel collegamento: la 0.5.39 si collega con la 0.5.38 come prima.
 
